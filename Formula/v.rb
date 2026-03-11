@@ -5,21 +5,21 @@
 class V < Formula
   desc "v is a CLI tool"
   homepage "https://github.com/frob/v"
-  version "0.0.1"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/frob/v/releases/download/0.0.1/v_darwin_amd64.tar.gz"
-      sha256 "48f2898c5ef8f96a823eb6500f82de50b026a272e9749f7866e49edb7a63de22"
+      url "https://github.com/frob/v/releases/download/0.1.1/v_darwin_amd64.tar.gz"
+      sha256 "252de4118d8da375c67ff35cc86a6cbe83b8eb91ca63b7542cfe38423f36e561"
 
       def install
         bin.install "v"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/frob/v/releases/download/0.0.1/v_darwin_arm64.tar.gz"
-      sha256 "24ea190cd7602e1af2f2822222cacf7a88dc220c7e76246be64c92c28f169e74"
+      url "https://github.com/frob/v/releases/download/0.1.1/v_darwin_arm64.tar.gz"
+      sha256 "1cf531506b76dd6bacb70240e58daa078efffa6b389c1f53bf30556319af1df3"
 
       def install
         bin.install "v"
@@ -29,15 +29,15 @@ class V < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/frob/v/releases/download/0.0.1/v_linux_amd64.tar.gz"
-      sha256 "fcec1834c6976fd03a9c00a9ce118a58659f6336ed3be5d9d09e91b901362b89"
+      url "https://github.com/frob/v/releases/download/0.1.1/v_linux_amd64.tar.gz"
+      sha256 "55c38b805c712852925bf886b202924e6228638761355a30645a7613fada4ce4"
       def install
         bin.install "v"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/frob/v/releases/download/0.0.1/v_linux_arm64.tar.gz"
-      sha256 "27b44c3f596bccc8319693546d8ba3d04eafdfa7c9dee22c515b3da766cbbb65"
+      url "https://github.com/frob/v/releases/download/0.1.1/v_linux_arm64.tar.gz"
+      sha256 "fff27d1def80c722fd25f51aa59421e4fad3946bd5f3d3ceff7850d9a84716d4"
       def install
         bin.install "v"
       end
